@@ -39,11 +39,12 @@ jobs:
           ROZUMNYK_KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
         run: |
           chmod +x gradlew
-          ./gradlew --no-daemon assembleDebug bundleRelease
+          ./gradlew --no-daemon assembleDebug assembleRelease bundleRelease
 
       - uses: actions/upload-artifact@v4
         with:
           name: rozumnyk-${{ github.run_number }}
           path: |
             app/build/outputs/apk/debug/*.apk
+            app/build/outputs/apk/release/*.apk
             app/build/outputs/bundle/release/*.aab

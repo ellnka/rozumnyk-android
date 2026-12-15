@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Розумник: математика і мова</title>
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1733);--ink:light-dark(#16213b,#eaf0ff);--mute:light-dark(#55607a,#a7b3d2);--sky:light-dark(#1d5bd8,#1c3f98);--sky2:light-dark(#3a7af0,#2753bd);--sun:#ffc233;--roo:#e8692c;--earth:#c4531f;--card:light-dark(#f1f5ff,#16234a);--line:light-dark(#cfd9f2,#2b3d6e);--ok:light-dark(#168a49,#4fd68b);--bad:light-dark(#c93636,#ff7d7d);--okbg:light-dark(#e2f6e9,#123526);--badbg:light-dark(#fde8e8,#3d1b23);--acc:light-dark(#1d5bd8,#8fb4ff)}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Rubik,Nunito,system-ui,sans-serif;line-height:1.08;letter-spacing:-.01em;margin:0}
+.band{padding:clamp(22px,4vw,44px) max(5vw,18px)}
+.sky{background:linear-gradient(180deg,var(--sky),var(--sky2));color:#fff;padding-bottom:0}
+.hwrap{max-width:1000px;margin-inline:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,240px);align-items:end;gap:12px}
+.htext{padding-bottom:clamp(20px,3vw,34px)}
+h1{font-size:clamp(38px,7vw,56px);font-weight:700}
+.sub{margin:10px 0 0;font-size:19px;opacity:.95}
+.scene{display:block;width:100%;height:auto}
+.ground{height:12px;background:var(--earth)}
+main{max-width:1000px;margin-inline:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.subj{display:flex;flex-direction:column;gap:12px;padding:22px;border-radius:22px;border:2px solid var(--line);background:var(--card);text-decoration:none;color:inherit;box-shadow:0 6px 0 var(--line)}
+.subj:active{transform:translateY(3px);box-shadow:0 3px 0 var(--line)}
+.subj.ma{border-color:var(--sun);background:color-mix(in srgb,var(--sun) 13%,var(--bg))}
+.top{display:flex;align-items:center;gap:14px}
+.ico{flex:none;width:58px;height:58px;border-radius:16px;display:grid;place-items:center;font:700 25px Rubik,sans-serif;color:#fff}
+.ma .ico{background:var(--roo)}.uk .ico{background:var(--sky)}
+.subj h2{font-size:28px}
+.subj p{margin:0}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{background:var(--bg);border:1.5px solid var(--line);border-radius:999px;padding:3px 11px;font-size:14px;font-weight:800;white-space:nowrap}
+.go{margin-top:auto;display:block;text-align:center;border-radius:14px;padding:13px 18px;font-weight:800;font-size:18px;color:#fff}
+.ma .go{background:var(--roo)}.uk .go{background:var(--sky)}
+.about{max-width:1000px;margin-inline:auto;color:var(--mute);font-size:15.5px;border-top:2px solid var(--line);padding-top:18px}
+.about p{margin:0 0 10px}
+@media(max-width:600px){.hwrap{grid-template-columns:minmax(0,1fr) 120px}.sub{font-size:17px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="owl" viewBox="0 0 120 120">
+<ellipse cx="60" cy="116" rx="30" ry="3.5" fill="#0b1a3d" opacity=".18"/>
+<ellipse cx="27" cy="76" rx="11" ry="25" fill="#c4531f" transform="rotate(16 27 76)"/>
+<ellipse cx="93" cy="76" rx="11" ry="25" fill="#c4531f" transform="rotate(-16 93 76)"/>
+<ellipse cx="60" cy="72" rx="35" ry="40" fill="#e8692c"/>
+<ellipse cx="60" cy="84" rx="22" ry="25" fill="#f6a66f"/>
+<path d="M50 80q4 4 8 0M62 80q4 4 8 0M54 91q4 4 8 0M47 70q4 4 8 0M65 70q4 4 8 0" stroke="#d95d24" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<circle cx="45" cy="52" r="14" fill="#fff"/><circle cx="75" cy="52" r="14" fill="#fff"/>
+<circle cx="45" cy="52" r="14" fill="none" stroke="#c4531f" stroke-width="3"/><circle cx="75" cy="52" r="14" fill="none" stroke="#c4531f" stroke-width="3"/>
+<circle cx="47" cy="53" r="6.5" fill="#1d1d1d"/><circle cx="73" cy="53" r="6.5" fill="#1d1d1d"/>
+<circle cx="49" cy="50.5" r="2" fill="#fff"/><circle cx="75" cy="50.5" r="2" fill="#fff"/>
+<path d="M55 62 L65 62 L60 71 Z" fill="#ffc233"/>
+<ellipse cx="50" cy="111" rx="7" ry="4" fill="#ffc233"/><ellipse cx="70" cy="111" rx="7" ry="4" fill="#ffc233"/>
+<path d="M33 31 L60 21 L87 31 L60 41 Z" fill="#16213b"/>
+<path d="M42 35 v9 q18 7 36 0 v-9 L60 41 Z" fill="#26345a"/>
+<path d="M60 31 L84 36 v11" stroke="#ffc233" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<circle cx="84" cy="49" r="3.2" fill="#ffc233"/>
+</symbol></defs></svg>
+<header class="sky band">
+  <div class="hwrap">
+    <div class="htext">
+      <h1>Розумник</h1>
+      <p class="sub">Математика і українська мова для 3–4 класу · тренуємося до олімпіад</p>
+    </div>
+    <svg class="scene" viewBox="0 0 240 160" aria-hidden="true">
+      <circle cx="196" cy="40" r="24" fill="#ffc233"/>
+      <circle cx="196" cy="40" r="33" fill="#ffc233" opacity=".18"/>
+      <ellipse cx="120" cy="159" rx="130" ry="14" fill="#ffffff" opacity=".12"/>
+      <use href="#owl" x="40" y="22" width="138" height="138"/>
+    </svg>
+  </div>
+</header>
+<div class="ground"></div>
+<div class="band">
+<main>
+  <a class="subj ma" href="math.html">
+    <div class="top"><div class="ico" aria-hidden="true">1+2</div><h2>Математика</h2></div>
+    <p>Олімпіадні задачі для 3 класу, 4 класу і окремого рівня «Малюк» (3–4 клас): варіанти минулих років, олімпіада з таймером і тренування з поясненням до кожної задачі.</p>
+    <div class="tags"><span class="tag">3 клас</span><span class="tag">4 клас</span><span class="tag">«Малюк» 3–4</span></div>
+    <span class="go">Відкрити</span>
+  </a>
+  <a class="subj uk" href="ukr.html">
+    <div class="top"><div class="ico" aria-hidden="true">Аа</div><h2>Українська мова</h2></div>
+    <p>Олімпіадні тести для 3 класу і письмові завдання, як на шкільному етапі: правопис, звуки й букви, будова слова, частини мови, речення.</p>
+    <div class="tags"><span class="tag">3 клас</span><span class="tag">тести</span><span class="tag">письмові завдання</span></div>
+    <span class="go">Відкрити</span>
+  </a>
+</main>
+</div>
+<div class="band" style="padding-top:0">
+<section class="about">
+  <p>Застосунок працює без інтернету. Він нічого не збирає й нікуди не передає: результати зберігаються лише на цьому пристрої. Реклами немає.</p>
+  <p>Математичні задачі взято з минулих років конкурсу «Кенгуру»; джерело вказано під кожною задачею. Завдання з української мови — тренувальні, частина — з олімпіад шкільного етапу.</p>
+</section>
+</div>
+</body>
+</html>

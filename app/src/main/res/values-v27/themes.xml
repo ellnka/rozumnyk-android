@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Rozumnyk" parent="Base.Theme.Rozumnyk">
+        <item name="android:windowLightNavigationBar">@bool/light_nav_bar</item>
+    </style>
+</resources>
